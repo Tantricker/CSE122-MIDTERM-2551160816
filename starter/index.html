@@ -1,198 +1,135 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>FitLife</title>
-    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
     <header id="home">
-      <div class="container header-inner">
-        <a href="#home" class="logo"
-          ><img src="assets/images/logo.png" alt="FitLife"
-        /></a>
-        <nav aria-label="Menu chính">
-          <a href="#home" class="active">Trang chủ</a>
-          <a href="#catalog">Gói tập</a>
-          <a href="#contact">Liên hệ</a>
-        </nav>
-        <a href="#cart" class="cart-link">Giỏ hàng</a>
-      </div>
+        <div class="container header-inner">
+            <a href="#home" class="logo"><img src="assets/images/logo.png" alt="FitLife"></a>
+            <nav aria-label="Menu chính">
+                <a href="#home" class="active">Trang chủ</a>
+                <a href="#catalog">Gói tập</a>
+                <a href="#contact">Liên hệ</a>
+            </nav>
+            <a href="#cart" class="cart-link">
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1h3l.4 2H16l-2 8H4L2 2H0zm5 12a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3m8 0a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3"/></svg>
+                Giỏ hàng <span id="cartCount">0</span>
+            </a>
+        </div>
     </header>
     <main>
-      <section id="hero">
-        <img
-          src="assets/images/banner.jpg"
-          class="hero-img"
-          alt="Hai huấn luyện viên trong phòng tập FitLife"
-        />
-        <div class="hero-content">
-          <div class="container">
-            <h1>Nâng cao sức khỏe, sống năng động hơn</h1>
-            <p>Gym · Yoga · PT cá nhân.</p>
-            <a href="#catalog" class="btn btn-brand">Khám phá gói tập →</a>
-          </div>
-        </div>
-      </section>
-      <section id="catalog">
-        <section id="catalog">
-          <div class="container">
-            <h2 class="section-title">Gói tập nổi bật</h2>
-            <div class="row g-4">
-              <div class="col-12 col-lg-4">
-                <article class="card h-100 product-card">
-                  <img
-                    src="assets/images/item-01.jpg"
-                    class="product-img"
-                    alt="Gói Gym Cơ bản"
-                  />
-                  <div class="card-body">
-                    <h3>Gói Gym Cơ bản</h3>
-                    <p class="desc">Tập luyện tại phòng gym hiện đại.</p>
-                    <p class="price">699.000 đ</p>
-                    <button
-                      type="button"
-                      class="btn btn-brand w-100 mt-auto add-btn"
-                      data-id="1"
-                      data-name="Gói Gym Cơ bản"
-                      data-price="699000"
-                      data-img="assets/images/item-01.jpg"
-                    >
-                      + Thêm vào giỏ
-                    </button>
-                  </div>
-                </article>
-              </div>
-              <div class="col-12 col-lg-4">
-                <article class="card h-100 product-card">
-                  <img
-                    src="assets/images/item-02.jpg"
-                    class="product-img"
-                    alt="Gói Yoga Thư giãn"
-                  />
-                  <div class="card-body">
-                    <h3>Gói Yoga Thư giãn</h3>
-                    <p class="desc">Cân bằng cơ thể và giảm căng thẳng.</p>
-                    <p class="price">799.000 đ</p>
-                    <button
-                      type="button"
-                      class="btn btn-brand w-100 mt-auto add-btn"
-                      data-id="2"
-                      data-name="Gói Yoga Thư giãn"
-                      data-price="799000"
-                      data-img="assets/images/item-02.jpg"
-                    >
-                      + Thêm vào giỏ
-                    </button>
-                  </div>
-                </article>
-              </div>
-              <div class="col-12 col-lg-4">
-                <article class="card h-100 product-card">
-                  <img
-                    src="assets/images/item-03.jpg"
-                    class="product-img"
-                    alt="Gói PT Cá nhân"
-                  />
-                  <div class="card-body">
-                    <h3>Gói PT Cá nhân</h3>
-                    <p class="desc">Huấn luyện 1:1 theo mục tiêu riêng.</p>
-                    <p class="price">1.990.000 đ</p>
-                    <button
-                      type="button"
-                      class="btn btn-brand w-100 mt-auto add-btn"
-                      data-id="3"
-                      data-name="Gói PT Cá nhân"
-                      data-price="1990000"
-                      data-img="assets/images/item-03.jpg"
-                    >
-                      + Thêm vào giỏ
-                    </button>
-                  </div>
-                </article>
-              </div>
+        <section id="hero">
+            <img src="assets/images/banner.jpg" class="hero-img" alt="Hai huấn luyện viên trong phòng tập FitLife">
+            <div class="hero-content">
+                <div class="container">
+                    <h1>Nâng cao sức khỏe, sống năng động hơn</h1>
+                    <p>Gym · Yoga · PT cá nhân.</p>
+                    <a href="#catalog" class="btn btn-brand">Khám phá gói tập →</a>
+                </div>
             </div>
-          </div>
         </section>
-      </section>
-      <section id="cart">
-        <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
-      </section>
-      <section id="checkout">
-        <div class="panel">
-          <h2>Thông tin đăng ký</h2>
-          <form id="checkoutForm" novalidate="">
-            <div class="mb-3">
-              <label for="fullName" class="form-label">Họ và tên *</label>
-              <input
-                type="text"
-                class="form-control"
-                id="fullName"
-                name="fullName"
-                placeholder="Nhập họ và tên"
-                required=""
-              />
-              <div class="invalid-feedback">Vui lòng nhập họ và tên.</div>
+        <section id="catalog">
+            <div class="container">
+                <h2 class="section-title">Gói tập nổi bật</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-lg-4">
+                        <article class="card h-100 product-card">
+                            <img src="assets/images/item-01.jpg" class="product-img" alt="Gói Gym Cơ bản">
+                            <div class="card-body">
+                                <h3>Gói Gym Cơ bản</h3>
+                                <p class="desc">Tập luyện tại phòng gym hiện đại.</p>
+                                <p class="price">699.000 đ</p>
+                                <button type="button" class="btn btn-brand w-100 mt-auto add-btn" data-id="1" data-name="Gói Gym Cơ bản" data-price="699000" data-img="assets/images/item-01.jpg">+ Thêm vào giỏ</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <article class="card h-100 product-card">
+                            <img src="assets/images/item-02.jpg" class="product-img" alt="Gói Yoga Thư giãn">
+                            <div class="card-body">
+                                <h3>Gói Yoga Thư giãn</h3>
+                                <p class="desc">Cân bằng cơ thể và giảm căng thẳng.</p>
+                                <p class="price">799.000 đ</p>
+                                <button type="button" class="btn btn-brand w-100 mt-auto add-btn" data-id="2" data-name="Gói Yoga Thư giãn" data-price="799000" data-img="assets/images/item-02.jpg">+ Thêm vào giỏ</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <article class="card h-100 product-card">
+                            <img src="assets/images/item-03.jpg" class="product-img" alt="Gói PT Cá nhân">
+                            <div class="card-body">
+                                <h3>Gói PT Cá nhân</h3>
+                                <p class="desc">Huấn luyện 1:1 theo mục tiêu riêng.</p>
+                                <p class="price">1.990.000 đ</p>
+                                <button type="button" class="btn btn-brand w-100 mt-auto add-btn" data-id="3" data-name="Gói PT Cá nhân" data-price="1990000" data-img="assets/images/item-03.jpg">+ Thêm vào giỏ</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
             </div>
-            <div class="mb-3">
-              <label for="email" class="form-label">Email *</label>
-              <input
-                type="email"
-                class="form-control"
-                id="email"
-                name="email"
-                placeholder="name@example.com"
-                required=""
-              />
-              <div class="invalid-feedback">Email chưa đúng định dạng.</div>
+        </section>
+        <div class="order-area">
+        <div class="container order-grid">
+        <section id="cart">
+            <div class="panel">
+                <h2>Giỏ hàng của bạn</h2>
+                <div class="table-responsive">
+                    <table class="table align-middle">
+                        <thead>
+                            <tr><th>Gói tập</th><th>Đơn giá</th><th>Số tháng</th><th>Thành tiền</th><th><span class="visually-hidden">Thao tác</span></th></tr>
+                        </thead>
+                        <tbody id="cartBody"></tbody>
+                    </table>
+                </div>
+                <div class="cart-footer">
+                    <button type="button" class="btn btn-outline-secondary btn-sm" id="clearCart">Xóa giỏ hàng</button>
+                    <p class="total">Tổng tiền: <span id="grandTotal">0 đ</span></p>
+                </div>
             </div>
-            <div class="mb-3">
-              <label for="phone" class="form-label">Số điện thoại *</label>
-              <input
-                type="tel"
-                class="form-control"
-                id="phone"
-                name="phone"
-                placeholder="Nhập 10 chữ số"
-                required=""
-              />
-              <div class="invalid-feedback">
-                Số điện thoại phải gồm đúng 10 chữ số.
-              </div>
+        </section>
+        <section id="checkout">
+            <div class="panel">
+                <h2>Thông tin đăng ký</h2>
+                <form id="checkoutForm" novalidate>
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label">Họ và tên *</label>
+                                <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Nhập họ và tên" required>
+                                <div class="invalid-feedback">Vui lòng nhập họ và tên.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required>
+                                <div class="invalid-feedback">Email chưa đúng định dạng.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">Số điện thoại *</label>
+                                <input type="tel" class="form-control" id="phone" name="phone" placeholder="Nhập 10 chữ số" required>
+                                <div class="invalid-feedback">Số điện thoại phải gồm đúng 10 chữ số.</div>
+                            </div>
+                    <button type="submit" class="btn btn-brand w-100">Đăng ký</button>
+                    <div id="formMessage" class="mt-3" role="alert"></div>
+                </form>
             </div>
-            <button type="submit" class="btn btn-brand w-100">Đăng ký</button>
-            <div id="formMessage" class="mt-3" role="alert"></div>
-          </form>
+        </section>
         </div>
-      </section>
+        </div>
     </main>
     <footer id="contact">
-      <footer id="contact">
         <div class="container">
-          <div class="footer-cols">
-            <div>
-              <h2>FitLife</h2>
-              <p>Gym · Yoga · PT cá nhân.</p>
+            <div class="footer-cols">
+                <div><h2>FitLife</h2><p>Gym · Yoga · PT cá nhân.</p></div>
+                <div><h2>Liên kết nhanh</h2><p><a href="#home">Trang chủ</a> · <a href="#catalog">Gói tập</a> · <a href="#contact">Liên hệ</a></p></div>
+                <div><h2>Thông tin liên hệ</h2><p>Hà Nội, Việt Nam</p></div>
             </div>
-            <div>
-              <h2>Liên kết nhanh</h2>
-              <p>
-                <a href="#home">Trang chủ</a> · <a href="#catalog">Gói tập</a> ·
-                <a href="#contact">Liên hệ</a>
-              </p>
-            </div>
-            <div>
-              <h2>Thông tin liên hệ</h2>
-              <p>Hà Nội, Việt Nam</p>
-            </div>
-          </div>
-          <p class="copyright">© 2026 FitLife · CSE122 – Đại học Thủy Lợi</p>
+            <p class="copyright">© 2026 FitLife · CSE122 – Đại học Thủy Lợi</p>
         </div>
-      </footer>
     </footer>
     <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
     <script src="js/app.js"></script>
-  </body>
+</body>
 </html>
