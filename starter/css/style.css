@@ -1,0 +1,59 @@
+
+header {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-height: 86px;
+}
+
+.logo img {
+    width: 200px;
+    max-width: 100%;
+}
+
+nav {
+    display: flex;
+    gap: 38px;
+}
+
+nav a {
+    color: #172033;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 0;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--green);
+    border-bottom-color: var(--green);
+}
+
+.cart-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 13px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    color: #172033;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#cartCount {
+    min-width: 24px;
+    height: 24px;
+    padding: 0 6px;
+    border-radius: 12px;
+    background: var(--green);
+    color: #fff;
+    font-size: 13px;
+    display: grid;
+    place-items: center;
+}
